@@ -80,7 +80,7 @@ export default function Home() {
     try {
       setLoading(true);
       const response = await axios.post(
-        "${process.env.NEXT_PUBLIC_API_URL}/download-all",
+        `${process.env.NEXT_PUBLIC_API_URL}/download-all`,
         { videos: userProfile?.videos },
         {
           responseType: "blob",
